@@ -13,12 +13,12 @@ File: Hr_attrition_analysis.sql
 - IT and HR attrition is low (1 each)
 - Low salary employees are High Risk (below 35000)
 - Used CASE for risk level and RANK() window function
-- ## 3. Banking Transactions Analysis
+## 3. Banking Transactions Analysis
 File: banking_transactions_analysis.sql
 - Used JOIN between customers and transactions tables
 - Bangalore highest city total: 31000
 - Total Credit: 44500, Total Debit: 18500
-- Calculated customer balance using CASE with JOIN after MySQL
+- Calculated customer balance using CASE with JOIN 
 
 ## Tools Used
-MySQL, GROUP BY, CASE, Window Functions, Aggregate Functions
+MySQL, JOIN, GROUP BY, CASE, Window Functions, Aggregate Functions
